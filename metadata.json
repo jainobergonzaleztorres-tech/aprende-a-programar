@@ -1,0 +1,6 @@
+{
+  "name": "CodeQuest: Aventura de Programación",
+  "description": "Una aplicación web educativa e interactiva para aprender a programar jugando con mundos, bloques, código y desafíos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
